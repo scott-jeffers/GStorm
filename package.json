@@ -4,15 +4,19 @@
   "private": true,
   "scripts": {
     "dev": "npm run dev --workspace=client",
-    "build:client": "npm run build --workspace=client"
+    "build:client": "npm run build --workspace=client",
+    "build": "npm run build --workspace=client",
+    "cf:dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "workspaces": [
     "client"
   ],
   "devDependencies": {
-    "concurrently": "^8.2.2"
+    "concurrently": "^8.2.2",
+    "wrangler": "^4.173.1"
   },
   "dependencies": {
     "axios": "^1.7.2"
   }
-} 
+}
