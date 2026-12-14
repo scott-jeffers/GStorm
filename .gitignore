@@ -128,3 +128,6 @@ dist/
 
 # Netlify Functions build output
 .netlify/ 
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars*

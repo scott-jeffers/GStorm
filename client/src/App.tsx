@@ -214,7 +214,7 @@ function App() {
           statusMessage: `Fetching data for ${lat.toFixed(4)}, ${lon.toFixed(4)}...`
       }));
 
-      // Use the relative path directly, thanks to Netlify redirects in netlify.toml
+      // Relative path; /api/* is handled by the Cloudflare Worker (worker/index.js)
       const apiUrl = `/api/noaa-pfds?lat=${lat}&lon=${lon}`;
 
       try {
